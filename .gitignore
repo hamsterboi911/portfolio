@@ -1,0 +1,11 @@
+# Never upload secrets
+.env
+*.pem
+*.key
+id_rsa*
+*.token
+
+# Editor and system files
+.DS_Store
+.vscode/
+*.swp
